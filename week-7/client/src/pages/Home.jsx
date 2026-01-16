@@ -1,16 +1,20 @@
 //  implement the home page UI here.
-import React from 'react'
+import React from "react";
 
 // compoents imports
-import Login from '../components/Login'
-import Register from '../components/Register'
-import Courses from '../components/Courses'
+import Header from "../components/Header";
+import Body from "../components/Body";
+import Footer from "../components/Footer";
 
 const Home = () => {
   return (
-    //  write home page UI code here
-    <div>Home</div>
-  )
-}
+    <div className="w-screen h-screen flex flex-col bg-white">
+      {/* Header */}
+      <Header></Header>
+      <Body></Body>
+      <Footer></Footer>
+    </div>
+  );
+};
 
-export default Home
+export default Home;
